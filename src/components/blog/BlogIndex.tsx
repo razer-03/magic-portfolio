@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { Column, Row, Text, Tag, Button, Grid } from "@once-ui-system/core";
 import Post from "./Post";
 
@@ -26,6 +26,17 @@ interface BlogIndexProps {
 
 export function BlogIndex({ posts, thumbnail = false }: BlogIndexProps) {
   const [selectedTag, setSelectedTag] = useState<string | null>(null);
+  
+  // Check for filter parameter in URL on component mount
+  useEffect(() => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const filterParam = urlParams.get('filter');
+    if (filterParam) {
+      setSelectedTag(decodeURIComponent(filterParam));
+      // Clean up URL without causing navigation
+      window.history.replaceState({}, '', '/blog');
+    }
+  }, []);
   
   // Sort blogs by date (newest first)
   const sortedBlogs = useMemo(() => {
