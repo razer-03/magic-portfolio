@@ -2,14 +2,14 @@ import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/
 import { Line, Logo, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Alex",
-  lastName: "Chen",
-  name: `Alex Chen`,
+  firstName: "Rahul",
+  lastName: "Raj",
+  name: `Rahul Raj`,
   role: "Quantum Chemistry PhD Student",
   avatar: "/images/avatar.jpg",
-  email: "alex.chen@university.edu",
-  location: "America/New_York", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Mandarin"], // optional: Leave the array empty if you don't want to display languages
+  email: "rahul.k@university.edu",
+  location: "Europe/Vienna", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  languages: ["English", "Hindi"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter: Newsletter = {
@@ -24,12 +24,12 @@ const social: Social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/alexchen-quantchem",
+    link: "https://github.com/RahulRaj-quantchem",
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/in/alex-chen-quantchem/",
+    link: "https://www.linkedin.com/in/Rahul-Raj-quantchem/",
   },
   {
     name: "Email",
@@ -43,7 +43,7 @@ const home: Home = {
   image: "/images/og/home.jpg",
   label: "Home",
   title: `${person.name} - Quantum Chemistry PhD Student | Computational Methods & Electronic Structure Theory`,
-  description: `PhD student in quantum chemistry at Columbia University developing computational methods for electronic structure calculations. Expert in Obara-Saika integrals, DFT, coupled-cluster theory, and high-performance quantum chemistry software.`,
+  description: `PhD student in quantum chemistry at University developing computational methods for electronic structure calculations. Expert in Obara-Saika integrals, DFT, coupled-cluster theory, and high-performance quantum chemistry software.`,
   headline: <>Exploring molecular interactions through computational chemistry</>,
   featured: {
     display: true,
@@ -52,7 +52,7 @@ const home: Home = {
         <strong className="ml-4">Research</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
-          Featured paper
+          Featured Blog
         </Text>
       </Row>
     ),
@@ -60,12 +60,12 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm Alex, a PhD student in quantum chemistry at{" "}
+      I'm Rahul, a PhD student in quantum chemistry at{" "}
       <Text onBackground="brand-medium" weight="strong">
-        Columbia University
+         University
       </Text>
       , where I develop computational methods
-      <br /> for understanding molecular interactions. I focus on electronic structure theory.
+      <br /> for understanding molecular interactions. I focus on electronic structure theory method development.
     </>
   ),
 };
@@ -74,7 +74,7 @@ const about: About = {
   path: "/about",
   label: "About",
   title: `About – ${person.name}`,
-  description: `Meet ${person.name}, ${person.role} from Columbia University`,
+  description: `Meet ${person.name}, ${person.role} from University`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -91,7 +91,7 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Alex is a PhD student in quantum chemistry at Columbia University with a focus on 
+        Rahul is a PhD student in quantum chemistry at University with a focus on 
         developing and implementing computational methods for electronic structure calculations. 
         Their research centers on improving the efficiency of electron repulsion integral 
         calculations and exploring novel approaches to correlation methods.
@@ -103,13 +103,13 @@ const about: About = {
     title: "Research Experience",
     experiences: [
       {
-        company: "Columbia University - Chemical Physics Laboratory",
-        timeframe: "2022 - Present",
+        company: "University of Zurich - Chemical and Molecular Sciences",
+        timeframe: "2024 - Present",
         role: "PhD Student in Quantum Chemistry",
         achievements: [
           <>
             <strong>Method Development:</strong> Developed novel algorithms for computing electron repulsion integrals 
-            using the Obara-Saika recursion scheme, achieving 40% speedup for large basis sets in electronic structure calculations.
+            using the Obara-Saika recursion scheme and other such methods, to achieve speedup for integral calculations for electron repulsion integral.
           </>,
           <>
             <strong>Software Implementation:</strong> Implemented parallel density functional theory (DFT) code in Python/C++ 
@@ -231,7 +231,7 @@ const about: About = {
     title: "Technical skills",
     skills: [
       {
-        title: "Quantum Chemistry Software & Theory",
+        title: "Quantum Chemistry Theory & Software",
         description: (
           <>Expert in electronic structure theory using Gaussian, ORCA, Q-Chem, PySCF, and MOLPRO. Specialized in DFT, post-Hartree-Fock methods (MP2, CCSD(T)), and multireference approaches (CASSCF, MRCI).</>
         ),
